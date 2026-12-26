@@ -1,33 +1,26 @@
-# 生成式软件工程学习笔记 · NJU 26 秋
+# Generative Software Engineering • Nanjing University
 
-> 没有token的CS学生应当立即退学
+Personal study notes from Prof. Yanyan Jiang’s Fall 2026 course · [中文目录](README.zh-CN.md)
 
-## 写在前面
+I came to AI from the humanities. In a software engineering lecture, I can follow the example and still miss the assumption that makes it work. These are the notes I wish I’d had the first time through.
 
-笔者非纯血CS背景，是文科生转AI（谁说不是呢😃），因此，写笔记会更加关注自己"跳一跳能够得着"的知识，并且结合AI给的内容尽力延伸。
+I leave questions like “What am I missing here?” in the text. Sometimes the next step is a definition. Sometimes it’s a small example I can try with an AI assistant. If you’re new to the subject, start with [Lecture 2](./02-扩大我的世界.md) and ask yourself what an agent can see beyond the message you just typed.
 
-在我摸索AI的过程中，我感受到了一层"厚障壁"和自己的畏难情绪。但没关系，我们可以以人为师。蒋炎岩老师的这门课是非常好的学习资源，所以我会把我学习这门课所有的笔记开源。
+## Reading guide
 
-本笔记适合非技术背景的人阅读，也非常欢迎技术背景的人批评指正。欢迎在 issue 区与我交流！
+The notes are in **Chinese**. Read the Markdown files on GitHub. For the illustrated HTML notes, [download the repository](https://github.com/YiningWang32/gen-sw-notes/archive/refs/heads/main.zip), unzip it and open a lesson in your browser.
 
-## 目录
+| Lecture | Topic | Format |
+| --- | --- | --- |
+| 01 | [From language models to agents](./01-没有token的CS学生应当立即退学.md) • What software engineering looks like from a student’s perspective | Markdown |
+| 02 | [What goes into an agent’s context?](./02-扩大我的世界.md) • Instructions, tools and longer tasks | Markdown |
+| 03 | [Managing a software repository, part 1](./03-软件仓库管理.html) | HTML · [Video](https://www.bilibili.com/video/BV1kybV6DE47) |
+| 04 | [Managing a software repository, part 2](./04-软件仓库管理2.html) | HTML · [Video](https://www.bilibili.com/video/BV1Q6en6NEUo) |
+| 05 | [How software engineering evolved](./05-软件工程的来龙去脉.html) | HTML · [Video](https://www.bilibili.com/video/BV1Nyeq6qEt8) |
+| 06 | [Requirements and architecture, part 1](./06-需求和架构1.html) | HTML · [Video](https://www.bilibili.com/video/BV1Rch76WEfQ) |
 
-| # | 笔记 | 链接 |
-|---|------|------|
-| 01 | 没有token的CS学生应当立即退学（绪论 · 从 LLM 到 Agent · 普通人视角 · 软件工程 · ehall Discussion） | [01-没有token的CS学生应当立即退学.md](./01-没有token的CS学生应当立即退学.md) |
-| 02 | 扩大我的世界（Prompt(Context) Engineering · 使模型遵循指令的技巧 · 处理更长程任务 Long-Horizon） | [02-扩大我的世界.md](./02-扩大我的世界.md) |
-| 03 | 软件仓库管理（图文版 · B站 BV1kybV6DE47） | [03-软件仓库管理.html](./03-软件仓库管理.html) |
-| 04 | 软件仓库管理 (2)（图文版 · B站 BV1Q6en6NEUo） | [04-软件仓库管理2.html](./04-软件仓库管理2.html) |
-| 05 | 软件工程的来龙去脉（图文版 · B站 BV1Nyeq6qEt8） | [05-软件工程的来龙去脉.html](./05-软件工程的来龙去脉.html) |
-| 06 | 需求和架构 (1)（图文版 · B站 BV1Rch76WEfQ） | [06-需求和架构1.html](./06-需求和架构1.html) |
+## Help improve the notes
 
-*之后每上一节课，这里会追加一篇。*
+I use AI to explore questions raised in class. These explanations are my own study material and may contain mistakes. If something seems wrong or assumes too much background, [open an issue](https://github.com/YiningWang32/gen-sw-notes/issues) with the lecture number and the passage.
 
-## 相关链接
-
-- 公众号「提拉柠苏」：同步发布排版版笔记
-- 课程：南京大学《生成式软件工程》（蒋炎岩），NJU 26 秋
-
----
-
-ーー 提拉柠苏 ーー
+I also publish formatted notes on WeChat under **提拉柠苏**.
